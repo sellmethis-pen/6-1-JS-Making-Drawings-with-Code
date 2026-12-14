@@ -11,8 +11,9 @@ void draw(){
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
-  
+  ellipse(200,100,100,80);
+  ellipse(200,180,100,80)
+  ellipse(200,260,100,80)
 
 }
 
@@ -50,5 +51,10 @@ void keyPressed(){
     fillG = random(100,255);
     fillB = 0;
   }
+    if(key == 'b' || key == 'B'){
+    fillR = 0;
+    fillG = 0;
+    fillB = random(100,255);
+    }
 }
 
